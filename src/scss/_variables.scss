@@ -1,0 +1,44 @@
+$colors: (
+  sand-100: #797261,
+  sand-200: #696352,
+  sand-300: #5e5542,
+
+  linen-100: #f3f1ea,
+  linen-200: #e7e6df,
+  linen-300: #dbd8cd,
+  linen-400: #d1cbbd,
+
+  gray-100: #9292928a,
+  gray-200: #5e5c5c,
+  gray-300: #353535,
+  gray-400: #222222,
+);
+
+$font-size: (
+  xs: 0.8125rem,
+  sm: 0.875rem,
+  md: 1rem,
+  lg: 1.25rem,
+  xl: 1.75rem,
+  2xl: 2rem,
+  3xl: 3.25rem,
+  4xl: 4rem,
+);
+
+$font-weight: (
+  light: 300,
+  normal: 400,
+  medium: 500,
+  semibold: 600,
+  bold: 700,
+);
+
+$border-radius: (
+  xs: 0.125rem,
+  sm: 0.25rem,
+  md: 0.325rem,
+  lg: 0.5rem,
+  xl: 0.75rem,
+  2xl: 2rem,
+  full: 50%,
+);

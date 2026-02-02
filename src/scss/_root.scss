@@ -1,0 +1,17 @@
+:root {
+  @each $key, $value in $colors {
+    --color-#{$key}: #{$value};
+  }
+
+  @each $key, $value in $font-size {
+    --font-size-#{$key}: #{$value};
+  }
+
+  @each $key, $value in $font-weight {
+    --font-weight-#{$key}: #{$value};
+  }
+
+  @each $key, $value in $border-radius {
+    --border-radius-#{$key}: #{$value};
+  }
+}
