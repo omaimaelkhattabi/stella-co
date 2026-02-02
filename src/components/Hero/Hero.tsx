@@ -1,6 +1,7 @@
 import cn from "classnames";
 import styles from "./hero.module.scss";
 import { ComponentPropsWithRef } from "react";
+import BaseLink from "../UI/BaseLink";
 
 type HeroProps = ComponentPropsWithRef<"div">;
 
@@ -15,6 +16,12 @@ export default function Hero({ className, ...props }: HeroProps) {
           Transforming interiors through personalized design solutions, turning your vision into
           reality for both indoor and outdoor spaces.
         </p>
+        <div className={styles.hero_footer}>
+          <BaseLink href="/designs" variant="outline">
+            Design yours
+          </BaseLink>
+          <BaseLink href="/contact">How it works</BaseLink>
+        </div>
       </div>
     </div>
   );

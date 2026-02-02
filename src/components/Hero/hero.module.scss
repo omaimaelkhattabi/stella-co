@@ -48,4 +48,11 @@
     font-size: var(--font-size-lg);
     color: var(--color-gray-200);
   }
+
+  &_footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+  }
 }
