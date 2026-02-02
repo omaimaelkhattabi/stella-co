@@ -2,6 +2,7 @@ import { davidLibre, greatVibes, montaga, rancho, roboto } from "./fonts";
 import type { Metadata } from "next";
 
 import "../scss/main.scss";
+import AppLayout from "@/components/AppLayout";
 
 export const metadata: Metadata = {
   title: "Stella & Co",
@@ -18,7 +19,7 @@ export default function RootLayout({
       <body
         className={`${roboto.variable} ${greatVibes.variable} ${rancho.variable} ${davidLibre.variable} ${montaga.variable}`}
       >
-        {children}
+        <AppLayout>{children}</AppLayout>
       </body>
     </html>
   );

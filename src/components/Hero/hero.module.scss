@@ -19,7 +19,7 @@
     background-repeat: no-repeat;
     background-size: cover;
     background-position: 50% 65%;
-    z-index: -1;
+    z-index: -10;
   }
 
   &::after {
@@ -27,6 +27,7 @@
     content: "";
     inset: 0;
     background-color: var(--color-gray-100);
+    z-index: -1;
   }
 
   &_container {

@@ -1,0 +1,20 @@
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding-block: 1.5rem;
+
+  &_container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &_logo {
+    color: var(--color-linen-100);
+    font-family: var(--font-montaga);
+    font-size: var(--font-size-lg);
+  }
+}
