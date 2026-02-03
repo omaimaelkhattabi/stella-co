@@ -12,7 +12,7 @@ export default function NavbarActions({ className, ...props }: NavbarActionsProp
       {NAVBAR_ACTIONS_VARIANTS.map((action) => {
         const Icon = action.icon;
         return (
-          <BaseLink key={action.href} href={action.href} shape="rounded" size="sm" variant="solid">
+          <BaseLink key={action.href} href={action.href} shape="rounded" size="xs" variant="solid">
             <Icon />
           </BaseLink>
         );

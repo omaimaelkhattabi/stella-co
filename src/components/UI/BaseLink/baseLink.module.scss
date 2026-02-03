@@ -20,21 +20,29 @@
     border: 1px solid currentColor;
 
     &:hover {
-      background-color: var(--color-sand-100);
+      background-color: var(--color-sand-200);
     }
   }
 
   &_unstyled {
     background-color: transparent;
     color: var(--color-linen-200);
+
+    &:hover {
+      background-color: var(--color-gray-300);
+    }
   }
 
-  &_sm {
+  &_xs {
     padding: 0.5rem;
   }
 
+  &_sm {
+    padding: 0.25rem 1.5rem;
+  }
+
   &_md {
-    padding: 0.5rem 1rem;
+    padding: 0.5rem 1.5rem;
   }
 
   &_lg {

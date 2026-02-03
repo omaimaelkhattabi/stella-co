@@ -6,7 +6,7 @@ import styles from "./baseLink.module.scss";
 
 export interface BaseLinkProps extends Omit<ComponentPropsWithRef<"a">, "href"> {
   variant?: "outline" | "solid" | "unstyled";
-  size?: "sm" | "md" | "lg";
+  size?: "xs" | "sm" | "md" | "lg";
   shape?: "rounded" | "square" | "pill";
   href: string;
 }
