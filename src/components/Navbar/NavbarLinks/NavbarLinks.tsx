@@ -2,7 +2,7 @@ import cn from "classnames";
 
 import styles from "./navbarLinks.module.scss";
 import { ComponentPropsWithRef } from "react";
-import Link from "next/link";
+import BaseLink from "@/components/UI/BaseLink";
 
 export type NavbarLinksProps = ComponentPropsWithRef<"div">;
 
@@ -10,9 +10,9 @@ export default function NavbarLinks({ className, ...props }: NavbarLinksProps) {
   return (
     <div className={cn(styles.navbarLinks, className)} {...props}>
       {NAVBAR_LINKS.map(({ href, label }) => (
-        <Link key={href} href={href} className={styles.navbarLinks_item}>
+        <BaseLink key={href} href={href} variant="unstyled" size="md">
           {label}
-        </Link>
+        </BaseLink>
       ))}
     </div>
   );

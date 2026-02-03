@@ -2,15 +2,9 @@
   background-color: var(--color-gray-50);
   backdrop-filter: blur(1.5);
   border-radius: var(--border-radius-2xl);
-  padding: 0.5rem 3rem;
+  padding: 0.25rem 3rem;
 
   display: flex;
   align-items: center;
-  gap: 1rem;
-
-  &_item {
-    padding: 0.25rem;
-    color: var(--color-linen-200);
-    cursor: pointer;
-  }
+  gap: 0.5rem;
 }
