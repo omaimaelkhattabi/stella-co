@@ -1,0 +1,20 @@
+.projectsBanner {
+  &_title {
+    font-size: var(--font-size-3xl);
+    font-family: var(--font-montaga);
+    color: var(--color-gray-300);
+    line-height: 1.4;
+    max-width: 500px;
+  }
+
+  &_content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  &_link {
+    margin-inline-end: auto;
+  }
+}
