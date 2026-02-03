@@ -2,6 +2,7 @@ import cn from "classnames";
 import styles from "./hero.module.scss";
 import { ComponentPropsWithRef } from "react";
 import BaseLink from "../UI/BaseLink";
+import Gallery from "./Gallery";
 
 type HeroProps = ComponentPropsWithRef<"div">;
 
@@ -23,6 +24,7 @@ export default function Hero({ className, ...props }: HeroProps) {
           <BaseLink href="/contact">How it works</BaseLink>
         </div>
       </div>
+      <Gallery />
     </div>
   );
 }
