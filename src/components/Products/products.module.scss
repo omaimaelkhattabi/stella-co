@@ -1,0 +1,12 @@
+.products {
+  background-color: var(--color-linen-400);
+  padding-block: 4rem;
+
+  &_title {
+    text-align: center;
+    font-family: var(--font-montaga);
+    font-size: var(--font-size-2xl);
+    color: var(--color-gray-300);
+    line-height: 1.4;
+  }
+}
