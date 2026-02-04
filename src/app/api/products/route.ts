@@ -1,6 +1,10 @@
-import { NextResponse } from "next/server";
+import { Products } from "@/types/Products";
+import { NextRequest, NextResponse } from "next/server";
 
-export async function GET() {
+export async function GET(req: NextRequest) {
+  const { searchParams } = new URL(req.url);
+  const isFeatured = searchParams.get("featured") === "true";
+
   const apiUrl = process.env.NEXT_PUBLIC_API_URL;
 
   if (!apiUrl) {
@@ -17,13 +21,21 @@ export async function GET() {
       throw new Error("Failed to fetch products");
     }
 
-    const allProducts = await response.json();
+    const allProducts: Products = await response.json();
 
-    return NextResponse.json(allProducts);
+    const filteredProducts = filterProducts({ products: allProducts, isFeatured });
+
+    return NextResponse.json(filteredProducts);
   } catch (error) {
     return NextResponse.json({
       error: (error as Error).message,
       status: 500,
     });
   }
+}
+
+function filterProducts({ products, isFeatured }: { products: Products; isFeatured: boolean }) {
+  if (!isFeatured) return products;
+
+  return products.filter((product) => product.featured === isFeatured);
 }
