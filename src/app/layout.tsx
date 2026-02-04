@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 
 import "../scss/main.scss";
 import AppLayout from "@/components/AppLayout";
+import Providers from "@/providers";
 
 export const metadata: Metadata = {
   title: "Stella & Co",
@@ -19,7 +20,9 @@ export default function RootLayout({
       <body
         className={`${roboto.variable} ${greatVibes.variable} ${rancho.variable} ${davidLibre.variable} ${montaga.variable}`}
       >
-        <AppLayout>{children}</AppLayout>
+        <Providers>
+          <AppLayout>{children}</AppLayout>
+        </Providers>
       </body>
     </html>
   );
