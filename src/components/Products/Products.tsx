@@ -15,8 +15,8 @@ export default function Products({ className, ...props }: ProductsProps) {
           See how we&apos;ve transformed <br /> spaces into beautiful works of art.
         </h2>
         <Filters />
+        <ProductsGallery />
       </div>
-      <ProductsGallery />
     </div>
   );
 }

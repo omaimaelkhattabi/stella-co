@@ -1,0 +1,12 @@
+.productsGallery {
+  padding-inline: 1rem;
+  overflow: hidden;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 1rem;
+
+  &_item {
+    flex: 0 0 320px;
+    width: 320px;
+  }
+}
