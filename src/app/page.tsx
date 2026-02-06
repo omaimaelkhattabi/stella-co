@@ -8,6 +8,7 @@ export default function Home() {
       <Hero />
       <Projects />
       <Products />
+      <div style={{ height: "100vh", backgroundColor: "beige" }}></div>
     </>
   );
 }
