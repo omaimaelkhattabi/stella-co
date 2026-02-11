@@ -1,14 +1,19 @@
+"use client";
+
 import Hero from "@/components/Hero";
 import Products from "@/components/Products";
 import Projects from "@/components/Projects/Projects";
+import { useRef } from "react";
 
 export default function Home() {
+  const wrapperRef = useRef<HTMLDivElement | null>(null);
   return (
     <>
       <Hero />
-      <Projects />
-      <Products />
-      <div style={{ height: "100vh", backgroundColor: "beige" }}></div>
+      <div ref={wrapperRef}>
+        <Projects />
+        <Products wrapperRef={wrapperRef} />
+      </div>
     </>
   );
 }
