@@ -1,7 +1,7 @@
 "use client";
 
 import { API_ROUTES, QUERY_KEYS } from "@/constants/api";
-import { Products } from "@/types/Products";
+import { GetProductsResponse } from "@/types/Products";
 import baseRequest from "@/utils/baseRequest";
 import { useQuery } from "@tanstack/react-query";
 
@@ -26,7 +26,7 @@ export async function getProducts({ isFeatured = false }: GetProductsParams) {
     params.featured = String(isFeatured);
   }
 
-  const { data } = await baseRequest<Products>({
+  const { data } = await baseRequest<GetProductsResponse>({
     method: "GET",
     url: API_ROUTES.GET_PRODUCTS,
     params,

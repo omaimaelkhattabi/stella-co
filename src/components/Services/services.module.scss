@@ -1,0 +1,13 @@
+.services {
+  background-color: var(--color-linen-200);
+  padding-block: 6rem;
+
+  &_title {
+    text-align: center;
+    font-family: var(--font-montaga);
+    font-size: var(--font-size-2xl);
+    color: var(--color-gray-300);
+    line-height: 1.4;
+    margin-block-end: 4rem;
+  }
+}

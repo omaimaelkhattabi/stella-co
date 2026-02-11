@@ -1,0 +1,45 @@
+.serviceCard {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+
+  &_numbredTitle {
+    color: var(--color-gray-300);
+    font-size: var(--font-size-sm);
+    width: auto;
+    position: relative;
+
+    &::after {
+      content: "";
+      position: absolute;
+      height: 0.25px;
+      background-color: var(--color-gray-50);
+      top: 50%;
+      transform: translateY(-50%);
+      left: 2rem;
+      right: 0;
+    }
+  }
+
+  &_title {
+    font-size: var(--font-size-md);
+    margin-block-start: 1rem;
+  }
+
+  &_description {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-300);
+    margin-block: 1rem;
+  }
+
+  &_image {
+    height: 360px;
+    width: 100%;
+    object-fit: cover;
+    margin-block-start: auto;
+    border-radius: var(--border-radius-md);
+    outline: 1.5px dashed var(--color-linen-200);
+    outline-offset: -0.5rem;
+  }
+}

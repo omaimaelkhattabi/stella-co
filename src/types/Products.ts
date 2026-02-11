@@ -11,4 +11,7 @@ export interface Product {
   shipping: boolean;
 }
 
-export type Products = Product[];
+/**
+ * This type represents the results we get from `GET /api/products`
+ */
+export type GetProductsResponse = Product[];

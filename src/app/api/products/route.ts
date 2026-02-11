@@ -1,4 +1,4 @@
-import { Products } from "@/types/Products";
+import { GetProductsResponse } from "@/types/Products";
 import { NextRequest, NextResponse } from "next/server";
 
 export async function GET(req: NextRequest) {
@@ -21,7 +21,7 @@ export async function GET(req: NextRequest) {
       throw new Error("Failed to fetch products");
     }
 
-    const allProducts: Products = await response.json();
+    const allProducts: GetProductsResponse = await response.json();
 
     const filteredProducts = filterProducts({ products: allProducts, isFeatured });
 
@@ -34,7 +34,13 @@ export async function GET(req: NextRequest) {
   }
 }
 
-function filterProducts({ products, isFeatured }: { products: Products; isFeatured: boolean }) {
+function filterProducts({
+  products,
+  isFeatured,
+}: {
+  products: GetProductsResponse;
+  isFeatured: boolean;
+}) {
   if (!isFeatured) return products;
 
   return products.filter((product) => product.featured === isFeatured);
