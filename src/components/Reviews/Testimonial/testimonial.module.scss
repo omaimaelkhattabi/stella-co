@@ -1,0 +1,19 @@
+.testimonial {
+  max-width: 70%;
+  text-align: center;
+  margin-inline: auto;
+  color: var(--color-sand-300);
+
+  &_name {
+    font-family: var(--font-rancho);
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-xl);
+    margin-block-end: 2rem;
+  }
+
+  &_review {
+    font-family: var(--font-david-libre);
+    font-size: var(--font-size-md);
+    line-height: 1.7;
+  }
+}

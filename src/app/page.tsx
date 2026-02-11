@@ -3,6 +3,7 @@
 import Hero from "@/components/Hero";
 import Products from "@/components/Products";
 import Projects from "@/components/Projects/Projects";
+import Reviews from "@/components/Reviews";
 import Services from "@/components/Services";
 import { useRef } from "react";
 
@@ -15,8 +16,8 @@ export default function Home() {
         <Projects />
         <Products wrapperRef={wrapperRef} />
         <Services />
+        <Reviews />
       </div>
-      <div style={{ backgroundColor: "red", height: "100vh" }}></div>
     </>
   );
 }

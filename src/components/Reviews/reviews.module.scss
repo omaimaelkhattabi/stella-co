@@ -1,0 +1,27 @@
+.reviews {
+  padding-block: 6rem;
+  background-image: url("/assets/reviews.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  &_container {
+    padding: 6rem;
+    background-color: var(--color-linen-300);
+    position: relative;
+  }
+
+  &_previousButton,
+  &_nextButton {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  &_previousButton {
+    left: 4rem;
+  }
+
+  &_nextButton {
+    right: 4rem;
+  }
+}
