@@ -39,10 +39,10 @@ export default function ProductsGallery({
         ease: "none",
         scrollTrigger: {
           trigger: sectionRef.current,
-          start: "top 20%",
+          start: "top 15%",
           pinSpacing: false,
           pin: wrapperRef.current,
-          end: `+=${totalX}`,
+          end: `+=${totalX * 2}`,
           scrub: true,
           anticipatePin: 1,
         },

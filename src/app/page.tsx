@@ -1,5 +1,6 @@
 "use client";
 
+import Contact from "@/components/Contact";
 import Hero from "@/components/Hero";
 import Products from "@/components/Products";
 import Projects from "@/components/Projects/Projects";
@@ -17,6 +18,7 @@ export default function Home() {
         <Products wrapperRef={wrapperRef} />
         <Services />
         <Reviews />
+        <Contact />
       </div>
     </>
   );

@@ -1,0 +1,11 @@
+.contact {
+  background-color: var(--color-linen-200);
+  padding-block: 6rem;
+
+  &_image {
+    height: 580px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: var(--border-radius-xl);
+  }
+}
