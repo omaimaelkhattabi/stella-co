@@ -3,7 +3,11 @@
 import styles from "./contactForm.module.scss";
 import Input from "../UI/Input";
 import { SubmitHandler, useForm } from "react-hook-form";
-import { Request } from "@/types/Requests";
+import { requestSchema } from "@/types/schema";
+import z from "zod";
+import { zodResolver } from "@hookform/resolvers/zod";
+
+type Request = z.infer<typeof requestSchema>;
 
 export default function ContactForm() {
   const {
@@ -13,11 +17,9 @@ export default function ContactForm() {
     formState: { errors, isSubmitting },
   } = useForm<Request>({
     defaultValues: {
-      fullname: "",
-      email: "",
-      phone: "",
       location: "Stockholm",
     },
+    resolver: zodResolver(requestSchema),
   });
 
   const onSubmit: SubmitHandler<Request> = async (data) => {
@@ -33,51 +35,10 @@ export default function ContactForm() {
   };
   return (
     <form className={styles.contactForm} onSubmit={handleSubmit(onSubmit)}>
-      <Input
-        id="fullname"
-        label="Full Name"
-        {...register("fullname", {
-          required: "Full name is required",
-          minLength: {
-            value: 3,
-            message: "Full name must be at least 3 characters long",
-          },
-        })}
-        error={errors.fullname}
-      />
-      <Input
-        id="email"
-        label="Email Address"
-        {...register("email", {
-          required: "Email is required",
-          validate: (value) => {
-            if (!value.includes("@")) {
-              return "Please enter a valid email address";
-            }
-
-            return true;
-          },
-        })}
-        error={errors.email}
-      />
-      <Input
-        id="phone"
-        label="Phone Number"
-        {...register("phone", {
-          required: "Phone number is required",
-        })}
-        error={errors.phone}
-      />
-      <Input
-        id="location"
-        label="Location"
-        {...register("location", {
-          required: "Location is required",
-          validate: (value) =>
-            ["Stockholm", "Malmo", "Norkopping"].includes(value) || "Invalid location",
-        })}
-        error={errors.location}
-      />
+      <Input id="fullname" label="Full Name" {...register("fullname")} error={errors.fullname} />
+      <Input id="email" label="Email Address" {...register("email")} error={errors.email} />
+      <Input id="phone" label="Phone Number" {...register("phone")} error={errors.phone} />
+      <Input id="location" label="Location" {...register("location")} error={errors.location} />
       {errors.root && <p className={styles.input_error}>{errors.root.message}</p>}
       <button disabled={isSubmitting} type="submit" className={styles.contactForm_submitButton}>
         {isSubmitting ? "Submitting..." : "Request a Consultation"}
