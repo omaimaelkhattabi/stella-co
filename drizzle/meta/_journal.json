@@ -15,6 +15,13 @@
       "when": 1771280984903,
       "tag": "0001_sparkling_lilith",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1771281775656,
+      "tag": "0002_polite_silverclaw",
+      "breakpoints": true
     }
   ]
 }

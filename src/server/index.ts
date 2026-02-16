@@ -25,7 +25,6 @@ export const appRouter = router({
         email: opts.input.email,
         phone: opts.input.phone,
         location: opts.input.location,
-        status: "pending",
       })
       .run();
     return true;

@@ -1,0 +1,1 @@
+ALTER TABLE `requests` ADD `assigned_to` text DEFAULT '';

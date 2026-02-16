@@ -6,5 +6,6 @@ export const customerRequests = sqliteTable("requests", {
   email: text("email").notNull(),
   phone: text("phone").notNull(),
   location: text("location").notNull(),
-  status: text("status").notNull(),
+  status: text("status").default("pending"),
+  assignedTo: text("assigned_to").default(""),
 });
