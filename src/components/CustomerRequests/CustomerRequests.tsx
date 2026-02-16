@@ -4,5 +4,11 @@ import { trpc } from "@/app/_trpc/client";
 export default function CustomerRequests() {
   const customerRequests = trpc.getRequests.useQuery();
 
-  return <div>{JSON.stringify(customerRequests.data)}</div>;
+  return (
+    <div>
+      {customerRequests.data?.map((request) => (
+        <div key={request.id}>{request.fullname}</div>
+      ))}
+    </div>
+  );
 }
