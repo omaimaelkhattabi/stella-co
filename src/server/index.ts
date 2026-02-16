@@ -11,6 +11,7 @@ const sqlite = new Database("sqlite.db");
 const db = drizzle(sqlite);
 
 migrate(db, { migrationsFolder: "drizzle" });
+
 export const appRouter = router({
   getRequests: publicProcedure.query(async () => {
     return await db.select().from(customerRequests).all();
@@ -24,6 +25,7 @@ export const appRouter = router({
         email: opts.input.email,
         phone: opts.input.phone,
         location: opts.input.location,
+        status: "pending",
       })
       .run();
     return true;

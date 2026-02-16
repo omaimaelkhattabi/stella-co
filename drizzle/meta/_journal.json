@@ -8,6 +8,13 @@
       "when": 1771278491991,
       "tag": "0000_stormy_ser_duncan",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1771280984903,
+      "tag": "0001_sparkling_lilith",
+      "breakpoints": true
     }
   ]
 }

@@ -7,7 +7,7 @@ export default function CustomerRequests() {
   return (
     <div>
       {customerRequests.data?.map((request) => (
-        <div key={request.id}>{request.fullname}</div>
+        <div key={request.id}>{request.status}</div>
       ))}
     </div>
   );
