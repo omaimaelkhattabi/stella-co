@@ -4,4 +4,29 @@
   border: 1px solid var(--color-sand-100);
   border-radius: var(--border-radius-xl);
   padding: 2rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+
+  &_submitButton {
+    --submitButton-color: var(--color-sand-300);
+
+    margin-inline-start: auto;
+    margin-block-start: 2rem;
+    background-color: var(--submitButton-color);
+    border-radius: var(--border-radius-md);
+    color: var(--color-linen-100);
+    padding: 0.75rem 1.5rem;
+    // text-transform: capitalize;
+    font-weight: var(--font-weight-semibold);
+    // font-family: var(--font-rancho);
+    // font-size: var(--font-size-md);
+    // letter-spacing: 1px;
+
+    &:hover {
+      --submitButton-color: var(--color-sand-200);
+    }
+  }
 }

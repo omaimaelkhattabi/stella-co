@@ -52,8 +52,9 @@
   }
 
   &_title {
-    font-size: var(--font-size-sm);
+    font-size: var(--font-size-xs);
     font-weight: var(--font-weight-semibold);
     text-transform: capitalize;
+    letter-spacing: 0.5px;
   }
 }

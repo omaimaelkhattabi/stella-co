@@ -10,7 +10,7 @@ export default function Contact({ className, ...props }: ContactProps) {
     <div className={cn(styles.contact, className)} {...props}>
       <div className="container">
         <div className="row">
-          <div className="col-4">
+          <div className="col">
             <img src="/assets/contact.jpg" alt="Contact" className={styles.contact_image} />
           </div>
           <div className="col">
