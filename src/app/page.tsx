@@ -1,6 +1,7 @@
 "use client";
 
 import Contact from "@/components/Contact";
+import CustomerRequests from "@/components/CustomerRequests";
 import Hero from "@/components/Hero";
 import Products from "@/components/Products";
 import Projects from "@/components/Projects/Projects";
@@ -19,6 +20,7 @@ export default function Home() {
         <Services />
         <Reviews />
         <Contact />
+        <CustomerRequests />
       </div>
     </>
   );
