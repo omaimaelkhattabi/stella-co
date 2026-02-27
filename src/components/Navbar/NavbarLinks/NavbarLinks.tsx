@@ -4,8 +4,8 @@ import cn from "classnames";
 
 import styles from "./navbarLinks.module.scss";
 import { ComponentPropsWithRef } from "react";
-import BaseLink from "@/components/UI/BaseLink";
 import { usePathname } from "next/navigation";
+import Link from "next/link";
 
 export type NavbarLinksProps = ComponentPropsWithRef<"div">;
 
@@ -14,14 +14,15 @@ export default function NavbarLinks({ className, ...props }: NavbarLinksProps) {
   return (
     <div className={cn(styles.navbarLinks, className)} {...props}>
       {NAVBAR_LINKS.map(({ href, label }) => (
-        <BaseLink
+        <Link
           key={href}
           href={href}
-          variant={pathname === href ? "solid" : "unstyled"}
-          size="sm"
+          className={cn(styles.navbarLinks_item, {
+            [styles.navbarLinks_activeItem]: pathname === href,
+          })}
         >
           {label}
-        </BaseLink>
+        </Link>
       ))}
     </div>
   );
@@ -46,6 +47,6 @@ const NAVBAR_LINKS = [
   },
   {
     href: "/contact",
-    label: "Contact-Us",
+    label: "Contact",
   },
 ] as const;

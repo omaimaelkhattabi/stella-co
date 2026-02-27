@@ -4,5 +4,21 @@
 
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 2rem;
+
+  &_item {
+    font-family: var(--font-montaga);
+    color: inherit;
+    border-bottom: 1px solid transparent;
+    transition: 100ms ease-out;
+    padding-inline: 0.25rem;
+
+    &:hover {
+      border-color: currentColor;
+    }
+  }
+
+  &_activeItem {
+    border-color: currentColor;
+  }
 }

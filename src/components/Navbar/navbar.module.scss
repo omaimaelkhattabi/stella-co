@@ -4,8 +4,12 @@
   top: 0;
   left: 0;
   right: 0;
-  padding-block: 1.5rem;
+  padding-block: 1rem;
   z-index: 10;
+
+  &_solid {
+    background-color: var(--color-linen-400);
+  }
 
   &_container {
     display: flex;
@@ -14,7 +18,7 @@
   }
 
   &_logo {
-    color: var(--color-linen-100);
+    color: inherit;
     font-family: var(--font-montaga);
     font-size: var(--font-size-lg);
   }
