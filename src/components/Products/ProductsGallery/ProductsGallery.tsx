@@ -63,7 +63,7 @@ export default function ProductsGallery({
     >
       {products.map((product) => (
         <div key={product.id} className="card col-md-3">
-          <Card {...product} />
+          <Card {...product} className={styles.productsGallery_card} />
         </div>
       ))}
     </div>

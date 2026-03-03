@@ -20,11 +20,7 @@ export default function ProductsBanner({ className, ...props }: ProductsBannerPr
                 comfort, character, and lasting quality into your home. From timeless silhouettes to
                 refined details, our furniture is made to be lived in and loved for years to come.
               </p>
-              <div className={styles.productsBanner_buttonContainer}>
-                <button className={styles.productsBanner_button}>
-                  Discover our new collection
-                </button>
-              </div>
+              <button className={styles.productsBanner_button}>Discover our new collection</button>
             </div>
           </div>
           <div className="col">

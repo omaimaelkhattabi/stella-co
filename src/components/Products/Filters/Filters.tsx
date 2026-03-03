@@ -10,9 +10,8 @@ export type FiltersProps = ComponentPropsWithRef<"div">;
 export default function Filters({ className, ...props }: FiltersProps) {
   return (
     <div className={cn(styles.filters, className)} {...props}>
-      {FILTERS_VARIANTS.map(({ label, icon: Icon }) => (
+      {FILTERS_VARIANTS.map(({ label }) => (
         <button type="button" key={label} className={styles.filters_button}>
-          <Icon className={styles.filter_icon} />
           <span>{label}</span>
         </button>
       ))}
@@ -21,8 +20,11 @@ export default function Filters({ className, ...props }: FiltersProps) {
 }
 
 const FILTERS_VARIANTS = [
-  { label: "bedroom", icon: MdOutlineBedroomParent },
-  { label: "living room", icon: MdOutlineRoomService },
+  { label: "all", icon: MdMenuBook },
   { label: "office", icon: MdMenuBook },
-  { label: "explore more", icon: TbLocationPlus },
+  { label: "living room", icon: MdOutlineRoomService },
+  { label: "kitchen", icon: MdMenuBook },
+  { label: "bedroom", icon: MdOutlineBedroomParent },
+  { label: "dinning", icon: TbLocationPlus },
+  { label: "kids", icon: TbLocationPlus },
 ] as const;

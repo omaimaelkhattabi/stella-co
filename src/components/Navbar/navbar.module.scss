@@ -11,6 +11,10 @@
     background-color: var(--color-linen-400);
   }
 
+  &_blured {
+    color: var(--color-linen-300);
+  }
+
   &_container {
     display: flex;
     align-items: center;

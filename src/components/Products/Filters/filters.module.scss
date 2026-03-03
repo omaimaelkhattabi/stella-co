@@ -2,23 +2,18 @@
   margin-block: 3rem;
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 1rem;
+  gap: 2rem;
 
   &_button {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-
-    background-color: var(--color-gray-300);
-    color: var(--color-linen-200);
-    padding: 0.5rem 1rem;
-    border-radius: var(--border-radius-2xl);
+    color: var(--color-gray-300);
+    border-bottom: 1px solid transparent;
     font-size: var(--font-size-sm);
+    font-family: var(--font-montaga);
     font-weight: var(--font-weight-semibold);
+    padding-block: 0.25rem;
 
     &:hover {
-      background-color: var(--color-gray-400);
+      border-color: var(--color-gray-400);
     }
 
     span {
