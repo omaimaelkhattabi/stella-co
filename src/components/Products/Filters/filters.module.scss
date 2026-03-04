@@ -2,12 +2,12 @@
   margin-block: 3rem;
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: 1.5rem;
 
   &_button {
     color: var(--color-gray-300);
     border-bottom: 1px solid transparent;
-    font-size: var(--font-size-sm);
+    font-size: var(--font-size-xs);
     font-family: var(--font-montaga);
     font-weight: var(--font-weight-semibold);
     padding-block: 0.25rem;
