@@ -1,4 +1,8 @@
 .productsList {
+  color: var(--color-linen-600);
+  font-weight: var(--font-weight-semibold);
+  font-style: italic;
+
   &_card {
     border: 1px solid var(--color-linen-400) !important;
   }

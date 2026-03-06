@@ -4,6 +4,7 @@ import { NextRequest, NextResponse } from "next/server";
 export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url);
   const isFeatured = searchParams.get("featured") === "true";
+  const category = searchParams.get("category");
 
   const apiUrl = process.env.NEXT_PUBLIC_API_URL;
 
@@ -23,7 +24,7 @@ export async function GET(req: NextRequest) {
 
     const allProducts: GetProductsResponse = await response.json();
 
-    const filteredProducts = filterProducts({ products: allProducts, isFeatured });
+    const filteredProducts = filterProducts({ products: allProducts, isFeatured, category });
 
     return NextResponse.json(filteredProducts);
   } catch (error) {
@@ -37,11 +38,24 @@ export async function GET(req: NextRequest) {
 function filterProducts({
   products,
   isFeatured,
+  category,
 }: {
   products: GetProductsResponse;
-  isFeatured: boolean;
+  isFeatured?: boolean;
+  category?: string | null;
 }) {
-  if (!isFeatured) return products;
+  if (!isFeatured && !category) return products;
 
-  return products.filter((product) => product.featured === isFeatured);
+  return products.filter((product) => {
+    if (isFeatured) {
+      return product.featured === isFeatured;
+    }
+    if (category === "all") return true;
+
+    if (category) {
+      return product.category === category;
+    }
+
+    return true;
+  });
 }

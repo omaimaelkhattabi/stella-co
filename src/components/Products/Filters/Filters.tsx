@@ -1,17 +1,32 @@
 import cn from "classnames";
 
 import styles from "./filters.module.scss";
-import { ComponentPropsWithRef } from "react";
+import { ComponentPropsWithRef, Dispatch, SetStateAction } from "react";
 import { MdOutlineBedroomParent, MdOutlineRoomService, MdMenuBook } from "react-icons/md";
 import { TbLocationPlus } from "react-icons/tb";
 
-export type FiltersProps = ComponentPropsWithRef<"div">;
+export type FiltersProps = ComponentPropsWithRef<"div"> & {
+  selectedCategory: string;
+  setSelectedCategory: Dispatch<SetStateAction<FiltersProps["selectedCategory"]>>;
+};
 
-export default function Filters({ className, ...props }: FiltersProps) {
+export default function Filters({
+  selectedCategory,
+  setSelectedCategory,
+  className,
+  ...props
+}: FiltersProps) {
   return (
     <div className={cn(styles.filters, className)} {...props}>
       {FILTERS_VARIANTS.map(({ label }) => (
-        <button type="button" key={label} className={styles.filters_button}>
+        <button
+          type="button"
+          key={label}
+          className={cn(styles.filters_button, {
+            [styles.filters_selectedCategory]: label === selectedCategory,
+          })}
+          onClick={() => setSelectedCategory(label)}
+        >
           <span>{label}</span>
         </button>
       ))}

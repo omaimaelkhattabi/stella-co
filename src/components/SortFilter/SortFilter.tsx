@@ -9,7 +9,6 @@ export type SortFilterProps = ComponentPropsWithRef<"div">;
 export default function SortFilter({ className, ...props }: SortFilterProps) {
   return (
     <div className={cn(styles.sortFilter, className)} {...props}>
-      <span>Sort By:</span>
       <Select />
     </div>
   );

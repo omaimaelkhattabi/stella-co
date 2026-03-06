@@ -24,6 +24,7 @@ export default function ProductsGallery({
   ...props
 }: ProductsGalleryProps) {
   const { data: products, isLoading, isError } = useProducts({ isFeatured: true });
+  console.log(products);
 
   const cardsRef = useRef<HTMLDivElement | null>(null);
 
