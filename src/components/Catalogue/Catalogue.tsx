@@ -11,7 +11,6 @@ import { SortTypeList } from "../SortFilter/SortFilter";
 export default function Catalogue() {
   const [selectedCategory, setSelectedCategory] = useState<string>("all");
   const [sortValue, setSortValue] = useState<SortTypeList>("lowest");
-  console.log(sortValue);
   return (
     <div className="container">
       <div className={styles.catalogue_header}>

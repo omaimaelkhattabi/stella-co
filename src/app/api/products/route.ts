@@ -9,10 +9,10 @@ export async function GET(req: NextRequest) {
   const apiUrl = process.env.NEXT_PUBLIC_API_URL;
 
   if (!apiUrl) {
-    return NextResponse.json({
-      error: "NEXT_PUBLIC_API_URL not defined in environment",
-      status: 500,
-    });
+    return NextResponse.json(
+      { error: "NEXT_PUBLIC_API_URL not defined in environment" },
+      { status: 500 },
+    );
   }
 
   try {
@@ -28,10 +28,10 @@ export async function GET(req: NextRequest) {
 
     return NextResponse.json(filteredProducts);
   } catch (error) {
-    return NextResponse.json({
-      error: (error as Error).message,
-      status: 500,
-    });
+    return NextResponse.json(
+      { error: (error as Error).message },
+      { status: 500 },
+    );
   }
 }
 

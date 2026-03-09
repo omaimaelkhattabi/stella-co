@@ -15,19 +15,19 @@ export default function ProductsList({
 }) {
   const { data: products } = useProducts({ category: selectedCategory });
 
-  if (products?.length === 0) {
-    return <div className={styles.productsList}>No products found in this category.</div>;
-  }
-
   if (!products) {
     return <div className={styles.productsList}>Loading...</div>;
+  }
+
+  if (products.length === 0) {
+    return <div className={styles.productsList}>No products found in this category.</div>;
   }
 
   const sortedProducts = sortProducts(products, sortValue);
 
   return (
     <div className="row g-4">
-      {sortedProducts?.map((p) => {
+      {sortedProducts.map((p) => {
         return (
           <div className="col-3" key={p.id}>
             <Card {...p} className={styles.productsList_card} />

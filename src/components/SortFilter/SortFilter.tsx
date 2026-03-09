@@ -12,9 +12,8 @@ export default function SortFilter({ setSortValue, className, ...props }: SortFi
   return (
     <div className={cn(styles.sortFilter, className)} {...props}>
       <Select
-        options={SORT_VARIANTS}
-        labels={SORT_LABELS}
-        onChange={(e) => setSortValue(e.target.value)}
+        options={sortOptions}
+        onChange={(e) => setSortValue(e.target.value as SortTypeList)}
       />
     </div>
   );
@@ -29,3 +28,8 @@ const SORT_LABELS = {
   "name-asc": "Name (A - Z)",
   "name-desc": "Name (Z - A)",
 };
+
+const sortOptions = SORT_VARIANTS.map((variant) => ({
+  value: variant,
+  label: SORT_LABELS[variant],
+}));
