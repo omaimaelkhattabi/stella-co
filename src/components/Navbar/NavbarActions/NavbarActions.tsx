@@ -4,16 +4,26 @@ import cn from "classnames";
 
 import styles from "./navbarActions.module.scss";
 import BaseLink from "@/components/UI/BaseLink";
-
+import { FavoritesBadge } from "./Badges";
 export type NavbarActionsProps = ComponentPropsWithRef<"div">;
 export default function NavbarActions({ className, ...props }: NavbarActionsProps) {
   return (
     <div className={cn(styles.navbarActions, className)} {...props}>
       {NAVBAR_ACTIONS_VARIANTS.map((action) => {
         const Icon = action.icon;
+        const Badge = "badge" in action ? action.badge : null;
+
         return (
-          <BaseLink key={action.href} href={action.href} shape="rounded" size="xs" variant="solid">
+          <BaseLink
+            key={action.href}
+            href={action.href}
+            shape="rounded"
+            size="xs"
+            variant="solid"
+            className={styles.navbarActions_item}
+          >
             <Icon />
+            {Badge && <Badge />}
           </BaseLink>
         );
       })}
@@ -21,7 +31,13 @@ export default function NavbarActions({ className, ...props }: NavbarActionsProp
   );
 }
 
-const NAVBAR_ACTIONS_VARIANTS = [
+type NavbarActionVariant = {
+  icon: React.ComponentType;
+  href: string;
+  badge?: React.ComponentType;
+};
+
+const NAVBAR_ACTIONS_VARIANTS: NavbarActionVariant[] = [
   {
     icon: FaRegUser,
     href: "/login",
@@ -29,9 +45,10 @@ const NAVBAR_ACTIONS_VARIANTS = [
   {
     icon: FaRegHeart,
     href: "/favorites",
+    badge: FavoritesBadge,
   },
   {
     icon: FaShoppingBag,
     href: "/cart",
   },
-] as const;
+];

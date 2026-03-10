@@ -1,0 +1,13 @@
+.favoritesBadge {
+  position: absolute;
+  top: -1rem;
+  right: -0.5rem;
+  background-color: var(--color-linen-800);
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: var(--border-radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-xs);
+}
