@@ -13,3 +13,7 @@ export const requestSchema = z.object({
 
 // TypeScript type inferred automatically
 export type Request = z.infer<typeof requestSchema>;
+
+export const favoriteSchema = z.object({
+  productId: z.string(),
+});

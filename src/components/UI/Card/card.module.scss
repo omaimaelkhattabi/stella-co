@@ -43,6 +43,10 @@
     &:hover {
       background-color: var(--color-linen-700);
     }
+
+    &_active {
+      background-color: var(--color-linen-700);
+    }
   }
 
   &_favoriteIcon {
